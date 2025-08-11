@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>add-in</title>
+
+    <!-- Office JavaScript API -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+
+    <!-- daisyUI CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+
+    <!-- Template styles -->
+    <link href="taskpane.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body data-theme="dark">
+    <header>
+        <img width="90" height="90" src="..\..\assets\check.jpg" alt="Icon" title="Icono" />
+        <h1 >Archivos y validaciones</h1>
+    </header>
+    <div>
+        <div class="navbar bg-base-100 shadow-sm">
+            <a class="btn btn-ghost text-xl">daisyUI</a>
+            <input id="file_via" type="file" class="file-input file-input-neutral" />
+            <button id="run" class="btn btn-primary">abrir</button>
+        </div>
+        <div class="navbar bg-base-100 shadow-sm">
+            <a class="btn btn-ghost text-xl">Validacion</a>
+            <input type="file" class="file-input file-input-neutral" />
+        </div>
+    </div>
+</body>
+</html>
